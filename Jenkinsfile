@@ -1,5 +1,3 @@
-# change your respective GITHUB folder url
-#change the path of python folder(python.exe) according to your local system (In cmd type where python)
 
 pipeline {
     agent any
@@ -30,3 +28,4 @@ pipeline {
         }
     }
 }
+
